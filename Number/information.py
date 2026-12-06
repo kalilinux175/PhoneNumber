@@ -37,27 +37,27 @@ WHITE = "\033[1;37m"
 NC = "\033[0m"
 
 KALI_DRAGON = [
-    f"{RED}.............. {NC}",
-    f"{RED} ..,;:ccc,. {NC}",
-    f"{RED} ......''';lxO. {NC}",
-    f"{RED}.....''''..........,:ld; {NC}",
-    f"{RED} .';;;:::;,,.x, {NC}",
-    f"{RED} ..'''. 0Xxoc:,. ... {NC}",
-    f"{RED} .... ,ONkc;,;cokOdc',. {NC}",
-    f"{RED} . OMo ':ddo. {NC}",
-    f"{RED} dMc :OO; {NC}",
-    f"{RED} 0M. .:o. {NC}",
-    f"{RED} ;Wd {NC}",
-    f"{RED} ;XO, {NC}",
-    f"{RED} ,d0Odlc;,.. {NC}",
-    f"{RED} ..',;:cdOOd::,. {NC}",
-    f"{RED} .:d;.':;. {NC}",
-    f"{RED} 'd, .' {NC}",
-    f"{RED} ;l .. {NC}",
-    f"{RED} .o {NC}",
-    f"{RED} c {NC}",
-    f"{RED} .' {NC}",
-    f"{RED} . {NC}",
+    f"{YELLOW}..............                                     {NC}",
+    f"{YELLOW}            ..,;:ccc,.                             {NC}",
+    f"{YELLOW}          ......''';lxO.                           {NC}",
+    f"{YELLOW}.....''''..........,:ld;                           {NC}",
+    f"{YELLOW}           .';;;:::;,,.x,                          {NC}",
+    f"{YELLOW}      ..'''.            0Xxoc:,.  ...              {NC}",
+    f"{YELLOW}  ....                ,ONkc;,;cokOdc',.            {NC}",
+    f"{YELLOW} .                   OMo           ':ddo.          {NC}",
+    f"{YELLOW}                    dMc               :OO;         {NC}",
+    f"{YELLOW}                    0M.                 .:o.       {NC}",
+    f"{YELLOW}                    ;Wd                            {NC}",
+    f"{YELLOW}                     ;XO,                          {NC}",
+    f"{YELLOW}                       ,d0Odlc;,..                 {NC}",
+    f"{YELLOW}                           ..',;:cdOOd::,.         {NC}",
+    f"{YELLOW}                                    .:d;.':;.      {NC}",
+    f"{YELLOW}                                       'd,  .'     {NC}",
+    f"{YELLOW}                                         ;l   ..   {NC}",
+    f"{YELLOW}                                          .o       {NC}",
+    f"{YELLOW}                                            c      {NC}",
+    f"{YELLOW}                                            .'     {NC}",
+    f"{YELLOW}                                             .     {NC}",
 ]
 
 ANSI_ESCAPE = re.compile(r"\x1b\[[0-9;]*m")
@@ -450,7 +450,6 @@ def run_built_in_module(cat_idx: int, tool_idx: int, tool_name: str, capability:
         handler()
         return
 
-    # Specialized deterministic helpers for select popular utilities
     if tool_name == "E.164 & International Formatter":
         live_phone_parse()
     elif tool_name == "IPv4 / IPv6 Format Validator":
